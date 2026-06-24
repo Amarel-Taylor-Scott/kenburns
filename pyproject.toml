@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kenburns"
+version = "0.1.0"
+description = "Plan a Ken Burns (pan + zoom) move over a still image — deterministic per-frame crops with easing, plus a ready ffmpeg zoompan command. Pure stdlib."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["ken-burns", "pan-zoom", "ffmpeg", "zoompan", "video", "image-to-video", "slideshow", "cli"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.urls]
+Repository = "https://github.com/Amarel-Taylor-Scott/kenburns"
+
+[project.scripts]
+kenburns = "kenburns.cli:main"
+
+[tool.setuptools]
+packages = ["kenburns"]
