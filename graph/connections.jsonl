@@ -1,0 +1,8 @@
+{"from": "github:Amarel-Taylor-Scott/kenburns/README.md#develop", "to": "github:Amarel-Taylor-Scott/kenburns", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/kenburns/README.md#easing", "to": "github:Amarel-Taylor-Scott/kenburns", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/kenburns/README.md#model", "to": "github:Amarel-Taylor-Scott/kenburns", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/kenburns/README.md#named-moves---preset", "to": "github:Amarel-Taylor-Scott/kenburns", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/kenburns/kenburns", "to": "github:Amarel-Taylor-Scott/kenburns", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/kenburns/kenburns/cli.py", "to": "github:Amarel-Taylor-Scott/kenburns", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/kenburns/kenburns/core.py", "to": "github:Amarel-Taylor-Scott/kenburns", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/kenburns/tests", "to": "github:Amarel-Taylor-Scott/kenburns", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

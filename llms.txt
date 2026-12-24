@@ -1,0 +1,24 @@
+# kenburns
+
+> Deterministic pure-stdlib Ken Burns planner: per-frame pan/zoom rects over a still image → ready ffmpeg zoompan command. Plan a Ken Burns (pan + zoom) move over a still image.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/kenburns/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Named moves (--preset)](https://github.com/Amarel-Taylor-Scott/kenburns/blob/main/README.md#named-moves---preset): zoom_in, zoom_out, pan_left, pan_right, pan_up, pan_down, zoom_in_tl, zoom_in_br, or build your own with --start-zoom/--start-cx/--start-cy and the matching --end- flags.
+- [Easing](https://github.com/Amarel-Taylor-Scott/kenburns/blob/main/README.md#easing): linear, ease_in, ease_out, ease_in_out (default), smoothstep.
+- [Model](https://github.com/Amarel-Taylor-Scott/kenburns/blob/main/README.md#model): A keyframe is (zoom, cx, cy): zoom >= 1 (1.0 = whole image), and (cx, cy) in [0,1] is the image point at the window centre.
+- [Develop](https://github.com/Amarel-Taylor-Scott/kenburns/blob/main/README.md#develop): Pure stdlib (dataclasses, argparse, json). No runtime dependencies.
+
+## Parts
+
+- [cli.py](https://github.com/Amarel-Taylor-Scott/kenburns/blob/main/kenburns/cli.py): kenburns CLI, plan a pan/zoom (Ken Burns) move over a still image. File kenburns/cli.py.
+- [core.py](https://github.com/Amarel-Taylor-Scott/kenburns/blob/main/kenburns/core.py): Ken Burns (pan + zoom) planning, deterministic, pure-stdlib core. File kenburns/core.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/kenburns/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/kenburns/blob/main/graph/connections.jsonl): what belongs to what
